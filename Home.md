@@ -85,4 +85,4 @@ my-python-app/
 - [Python Documentation](https://docs.python.org/3/)
 - [Flask Documentation](https://flask.palletsprojects.com/)
 
-[Index](https://github.com/edtroleis/wiki1/wiki)
+[Index](https://github.com/edtroleis/wiki-index/wiki)
